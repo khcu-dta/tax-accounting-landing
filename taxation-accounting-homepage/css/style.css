@@ -514,3 +514,98 @@
   .related-courses { gap: 6px; margin-top: 14px; padding-top: 12px; }
   .course-chip { padding: 6px 8px; font-size: 10px; }
 }
+
+
+/* AI와 세무회계 페이지 */
+.ai-page-content { padding-top: 10px; }
+.ai-intro-panel {
+  padding: clamp(28px, 5vw, 54px);
+  margin-bottom: 76px;
+  background: #f5f7fa;
+  border-left: 4px solid var(--blue);
+}
+.ai-intro-panel h2, .ai-section-heading h2, .ai-human-copy h2, .ai-vision-banner h2 {
+  margin: 0;
+  font-size: clamp(27px, 3.7vw, 42px);
+  line-height: 1.4;
+  letter-spacing: -.06em;
+}
+.ai-intro-panel h2 em, .ai-section-heading h2 em, .ai-human-copy h2 em, .ai-vision-banner h2 em {
+  color: var(--red);
+  font-style: normal;
+}
+.ai-intro-panel > p:last-child {
+  max-width: 760px;
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  word-break: keep-all;
+}
+.ai-section-heading { max-width: 850px; margin-bottom: 28px; }
+.ai-section-heading .eyebrow, .ai-intro-panel .eyebrow, .ai-human-copy .eyebrow { margin-bottom: 13px; }
+.ai-section-heading > p:last-child {
+  max-width: 680px;
+  margin: 15px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.ai-change-section { margin-bottom: 82px; }
+.ai-change-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.ai-change-card {
+  position: relative;
+  min-height: 265px;
+  padding: 25px 23px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+}
+.ai-card-number, .ai-course-tag {
+  color: var(--blue);
+  font: 700 10px var(--display);
+  letter-spacing: 1px;
+}
+.ai-card-symbol {
+  width: 48px; height: 48px; display: grid; place-items: center;
+  margin: 25px 0 18px; border-radius: 15px;
+  background: #edf3f8; color: var(--blue); font-size: 27px; font-weight: 700;
+}
+.ai-change-card:nth-child(2) .ai-card-symbol { background: #f8f2e8; color: #a17c38; }
+.ai-change-card:nth-child(3) .ai-card-symbol { background: #f8eff0; color: var(--red); }
+.ai-change-card h3, .ai-course-card h3 { margin: 0 0 10px; font-size: 17px; }
+.ai-change-card p, .ai-course-card p {
+  margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; word-break: keep-all;
+}
+.ai-human-section {
+  display: grid; grid-template-columns: 1fr .9fr; gap: 42px;
+  align-items: center; margin-bottom: 82px; padding: clamp(25px, 4vw, 44px);
+  background: #faf9f7; border-radius: 18px;
+}
+.ai-human-copy > p:last-child { margin: 17px 0 0; color: var(--muted); font-size: 13px; line-height: 2; word-break: keep-all; }
+.ai-competency-list { border-top: 1px solid #e4e1dc; }
+.ai-competency-list article { display: flex; gap: 17px; padding: 18px 0; border-bottom: 1px solid #e4e1dc; }
+.ai-competency-list article > b { color: var(--red); font: 700 12px var(--display); padding-top: 3px; }
+.ai-competency-list h3 { margin: 0 0 5px; font-size: 14px; }
+.ai-competency-list p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.ai-education-section { margin-bottom: 76px; }
+.ai-course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; margin-top: 27px; }
+.ai-course-card { padding: 24px 21px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.ai-course-card h3 { margin: 15px 0 10px; line-height: 1.5; }
+.ai-course-note { margin: 14px 0 0; color: #9296a0; font-size: 10px; line-height: 1.7; }
+.ai-curriculum-link { margin-top: 22px; }
+.btn-primary { background: var(--blue); color: #fff; }
+.ai-vision-banner { padding: clamp(30px, 5vw, 55px); background: var(--blue); color: #fff; border-radius: 3px; }
+.ai-vision-banner .eyebrow { color: #d9e3f4; margin-bottom: 13px; }
+.ai-vision-banner h2 em { color: #f0dba8; }
+.ai-vision-banner > p:not(.eyebrow) { max-width: 650px; margin: 17px 0 23px; color: rgba(255,255,255,.78); font-size: 13px; line-height: 1.9; }
+@media (max-width: 760px) {
+  .ai-intro-panel { margin-bottom: 52px; }
+  .ai-change-section, .ai-human-section, .ai-education-section { margin-bottom: 55px; }
+  .ai-change-grid, .ai-course-grid { grid-template-columns: 1fr; }
+  .ai-change-card { min-height: 0; padding: 21px; }
+  .ai-card-symbol { margin: 19px 0 14px; }
+  .ai-human-section { grid-template-columns: 1fr; gap: 24px; padding: 24px 20px; }
+  .ai-course-card { padding: 21px; }
+  .ai-vision-banner { padding: 29px 22px; }
+}
