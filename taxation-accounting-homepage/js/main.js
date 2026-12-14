@@ -8,6 +8,7 @@ const MENU = [
   {id:"ai",label:"AI 시대의 세무회계학과",dock:"AI",icon:"05"},
   {id:"admission",label:"입학 안내",dock:"입학안내",icon:"IN"},
   {id:"faq",label:"FAQ",dock:"FAQ",icon:"?"},
+  {id:"community",label:"커뮤니티",dock:"커뮤니티",icon:"♡"},
 ];
 
 const nav = document.getElementById("desktopNav");
@@ -18,7 +19,7 @@ nav.innerHTML = MENU.map(m =>
   `<button class="nav-link" data-page="${m.id}">${m.label}</button>`
 ).join("");
 
-const dockItems = ["home","about","nano","program","faq","admission"];
+const dockItems = ["home","about","nano","program","community","admission"];
 
 dock.innerHTML = dockItems.map(id => {
   const m = MENU.find(x => x.id === id);
