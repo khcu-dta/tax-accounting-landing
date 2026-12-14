@@ -973,8 +973,19 @@ body.curriculum-modal-open { overflow: hidden; }
   letter-spacing: .04em;
   line-height: 1.4;
 }
+.footer-brand-copy {
+  width: max-content;
+  align-items: flex-start;
+  text-align: left;
+}
+.footer-school-name,
 .footer-brand .footer-department-name {
-  color: #f0c5cc;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.footer-brand .footer-department-name {
+  color: #e4c987;
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -.055em;
