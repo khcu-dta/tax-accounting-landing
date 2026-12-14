@@ -471,3 +471,46 @@
   .strength-stat small { font-size: 19px; }
   .strength-heading > p:last-child { font-size: 12px; }
 }
+
+
+/* 학과 소개: 핵심 역량별 관련 교과목 */
+.about-value-grid > article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.related-courses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  width: 100%;
+}
+.related-label {
+  flex-basis: 100%;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+.course-chip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 6px 9px;
+  border: 1px solid rgba(166, 25, 46, .14);
+  border-radius: 999px;
+  background: #fbf5f5;
+  color: #8f2636;
+  font-size: 11px;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+@media (max-width: 760px) {
+  .related-courses { gap: 6px; margin-top: 14px; padding-top: 12px; }
+  .course-chip { padding: 6px 8px; font-size: 10px; }
+}
