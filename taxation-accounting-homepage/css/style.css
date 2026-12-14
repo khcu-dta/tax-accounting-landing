@@ -31,3 +31,206 @@
     background-repeat: no-repeat;
     background-position: center;
   }
+
+.program-card {
+  display: flex;
+  align-items: center;
+  font-size : 20px;
+}
+
+.program-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: auto;
+  color: #A6192E;
+  text-decoration: none;
+  width: 32px;
+  height: 32px;
+  transition: transform 0.25s ease;
+}
+.program-link svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.program-link:hover {
+  transform: translate(3px, -3px);
+}
+
+/* 나노디그리 과정 */
+.nano-course {
+  display: grid;
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.nano-course-header {
+  padding: 32px;
+  background: #f8f5f0;
+  border-radius: 16px;
+  border-left: 4px solid #A6192E;
+}
+
+.nano-course-header h2 {
+  margin: 8px 0 14px;
+  font-size: 25px;
+}
+
+.nano-course-header > p:last-child {
+  line-height: 1.8;
+}
+
+.nano-label {
+  display: block;
+  color: #A6192E;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.nano-info-card,
+.nano-subject-card,
+.nano-application {
+  padding: 28px;
+  border: 1px solid #e8e5e0;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.nano-info-card h3,
+.nano-subject-section > h3,
+.nano-application > h3 {
+  margin: 8px 0 14px;
+}
+
+.nano-subject-section {
+  display: grid;
+  gap: 14px;
+}
+
+.nano-subject-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.nano-subject-heading h4 {
+  margin: 6px 0 0;
+  font-size: 18px;
+}
+
+.nano-subject-heading > b {
+  color: #A6192E;
+  font-size: 14px;
+}
+
+.nano-subject-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.nano-subject-card li {
+  padding: 11px 16px;
+  background: #f7f5f2;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.nano-info-card {
+  border-top: 3px solid #A6192E;
+}
+
+
+.nano-subject-card.required {
+  border-top: 3px solid #005A9C;
+}
+
+.nano-subject-card.elective {
+  border-top: 3px solid #b99a60;
+}
+
+.nano-elective-list li {
+  flex: 1 1 28%;
+  text-align: center;
+}
+
+.nano-application {
+  background: #faf9f7;
+}
+
+.nano-process {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.nano-process-item {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+}
+
+.nano-process-item span {
+  color: #A6192E;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.nano-process-item h4 {
+  margin: 12px 0 8px;
+}
+
+.nano-process-item p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.nano-notice {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f3eee8;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.nano-notice strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #A6192E;
+}
+
+/* 모바일 대응 */
+@media (max-width: 640px) {
+  .nano-course-header,
+  .nano-info-card,
+  .nano-subject-card,
+  .nano-application {
+    padding: 22px;
+  }
+
+  .nano-course-header h2 {
+    font-size: 21px;
+  }
+
+  .nano-process {
+    grid-template-columns: 1fr;
+  }
+
+  .nano-elective-list li {
+    flex: 1 1 40%;
+  }
+}
+
+
