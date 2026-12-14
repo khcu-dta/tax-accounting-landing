@@ -1001,3 +1001,19 @@ body.curriculum-modal-open { overflow: hidden; }
   .footer-school-name { font-size: 11px; }
   .footer-brand .footer-department-name { font-size: 20px; }
 }
+
+
+/* HEADER BRAND: 학교명과 학과명의 좌우 끝선 맞춤 */
+.brand-copy {
+  width: max-content;
+  align-items: stretch;
+}
+.brand-copy > strong,
+.brand-copy > .brand-department-name {
+  display: block;
+  width: 100%;
+  white-space: nowrap;
+  text-align: justify;
+  text-align-last: justify;
+  text-justify: inter-character;
+}
