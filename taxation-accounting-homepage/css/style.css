@@ -851,3 +851,13 @@ body.curriculum-modal-open { overflow: hidden; }
   .admission-info-links a { justify-content: space-between; }
   .admission-contact { align-items: flex-start; flex-direction: column; gap: 12px; }
 }
+
+
+/* 합격 후 절차: 경희블루로 상단 절차와 시각적 균형 */
+.after-row .admission-row-label {
+  background: var(--blue);
+  color: #fff;
+}
+.after-row .admission-step > span { color: var(--blue); }
+.admission-step-date:before { content: none; }
+.admission-step-date { padding-left: 0; }
