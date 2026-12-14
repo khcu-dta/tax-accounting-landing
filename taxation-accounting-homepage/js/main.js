@@ -5,7 +5,7 @@ const MENU = [
  // {id:"curriculum",label:"교육과정",dock:"교육",icon:"02"},
   {id:"nano",label:"나노디그리 과정",dock:"나노디그리",icon:"NANO"},
   {id:"program",label:"특성화 프로그램",dock:"프로그램",icon:"💻"},
-  {id:"ai",label:"AI 시대의 세무회계학과",dock:"AI",icon:"05"},
+  {id:"ai",label:"AI와 세무회계",dock:"AI",icon:"05"},
   {id:"admission",label:"입학 안내",dock:"입학안내",icon:"IN"},
   {id:"faq",label:"FAQ",dock:"FAQ",icon:"?"},
   {id:"community",label:"커뮤니티",dock:"커뮤니티",icon:"♡"},
