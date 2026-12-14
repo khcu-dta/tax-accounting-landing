@@ -234,3 +234,108 @@
 }
 
 
+
+
+/* 커뮤니티 바로가기 */
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.community-card {
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(20, 30, 50, .045);
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+
+.community-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(166, 25, 46, .35);
+  box-shadow: 0 16px 32px rgba(20, 30, 50, .10);
+}
+
+.community-icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  background: #f7f3f1;
+  color: var(--red);
+}
+
+.community-icon svg {
+  display: block;
+  width: 46px;
+  height: 46px;
+}
+
+.community-card:nth-child(2) .community-icon {
+  background: #eef3f8;
+  color: var(--blue);
+}
+
+.community-card:nth-child(3) .community-icon {
+  background: #f8eff2;
+  color: #b33b69;
+}
+
+.community-card:nth-child(4) .community-icon {
+  background: #f5f1e7;
+  color: #9b7b3f;
+}
+
+.community-name {
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.community-card:focus-visible {
+  outline: 3px solid rgba(0, 90, 156, .35);
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .community-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .community-card {
+    border-radius: 20px;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .community-icon {
+    width: 66px;
+    height: 66px;
+    border-radius: 19px;
+  }
+
+  .community-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .community-name {
+    font-size: 13px;
+  }
+}
