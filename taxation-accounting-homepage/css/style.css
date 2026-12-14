@@ -933,8 +933,9 @@ body.curriculum-modal-open { overflow: hidden; }
 .about-enrollment-source {
   grid-column: 1 / -1;
   margin: -8px 0 0;
-  color: #9296a0;
-  font-size: 10px;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
   line-height: 1.7;
 }
 @media (max-width: 760px) {
