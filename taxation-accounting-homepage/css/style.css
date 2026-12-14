@@ -791,3 +791,63 @@ body.curriculum-modal-open { overflow: hidden; }
   .ai-admission-links strong { font-size: 13px; }
   .ai-admission-main-link { width: 100%; justify-content: center; }
 }
+
+
+/* 입학 안내: 단계별 절차 */
+.admission-content { padding-top: 12px; }
+.admission-process-section { margin-bottom: 54px; }
+.admission-section-heading { margin-bottom: 24px; }
+.admission-section-heading .eyebrow { margin-bottom: 9px; color: var(--red); }
+.admission-section-heading h2 { margin: 0; font-size: clamp(25px, 3vw, 34px); letter-spacing: -.055em; }
+.admission-section-heading > p:last-child { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.admission-process-board { overflow: hidden; border: 1px solid #e5e6e9; border-radius: 17px; background: #fff; box-shadow: 0 8px 28px rgba(24,35,53,.035); }
+.admission-process-row { display: grid; grid-template-columns: 150px minmax(0,1fr); }
+.admission-process-row + .admission-process-row { border-top: 1px solid #e7e8eb; }
+.admission-row-label { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; padding: 22px 14px; text-align: center; background: #a6192e; color: #fff; }
+.admission-row-label strong { font-size: 16px; letter-spacing: -.04em; }
+.admission-row-label span { font-size: 12px; font-weight: 600; line-height: 1.7; }
+.after-row .admission-row-label { background: #f5f5f6; color: var(--ink); }
+.admission-steps { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center; padding: 23px 8px; }
+.admission-step { min-width: 0; min-height: 88px; padding: 0 14px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid #ececef; }
+.admission-step:last-child { border-right: 0; }
+.admission-step > span { color: var(--red); font: 700 10px var(--display); letter-spacing: .5px; }
+.after-row .admission-step > span { color: #8d929a; }
+.admission-step h3 { margin: 9px 0 0; font-size: 14px; line-height: 1.55; letter-spacing: -.045em; word-break: keep-all; }
+.admission-step-date { position: relative; margin: 6px 0 0; padding-left: 15px; color: #858b94; font-size: 10px; line-height: 1.5; white-space: nowrap; }
+.admission-step-date:before { content: "□"; position: absolute; left: 0; top: 0; color: #a2a6ad; font-size: 10px; }
+.admission-process-note { margin: 13px 0 0; color: #9296a0; font-size: 11px; line-height: 1.7; }
+.admission-links-panel { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin: 48px 0 22px; padding: 27px 30px; border-radius: 15px; background: #f7f8fa; }
+.admission-links-panel .eyebrow { margin: 0 0 7px; color: var(--red); }
+.admission-links-panel h2 { margin: 0; font-size: 19px; letter-spacing: -.05em; }
+.admission-info-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.admission-info-links a { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border: 1px solid #e1e3e7; border-radius: 9px; background: #fff; color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 700; transition: border-color .2s, transform .2s; }
+.admission-info-links a:hover { border-color: var(--red); transform: translateY(-2px); }
+.admission-info-links a b { color: var(--red); font-size: 16px; }
+.admission-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 25px; }
+.admission-contact h3 { flex-basis: 100%; margin-bottom: 0; }
+.admission-contact p { margin: 0; color: var(--muted); font-size: 13px; }
+@media (max-width: 900px) {
+  .admission-process-row { grid-template-columns: 125px minmax(0,1fr); }
+  .admission-step { padding: 0 9px; }
+  .admission-step h3 { font-size: 12px; }
+  .admission-step-date { font-size: 9px; white-space: normal; }
+  .admission-links-panel { align-items: flex-start; flex-direction: column; gap: 17px; }
+}
+@media (max-width: 640px) {
+  .admission-process-board { border-radius: 13px; }
+  .admission-process-row { grid-template-columns: 1fr; }
+  .admission-row-label { align-items: flex-start; padding: 15px 18px; text-align: left; }
+  .application-row .admission-row-label { flex-direction: row; align-items: center; justify-content: space-between; }
+  .admission-row-label strong { font-size: 14px; }
+  .admission-row-label span { text-align: right; font-size: 10px; }
+  .admission-steps { grid-template-columns: 1fr; padding: 4px 17px; }
+  .admission-step { min-height: 0; padding: 15px 4px; border-right: 0; border-bottom: 1px solid #ececef; }
+  .admission-step:last-child { border-bottom: 0; }
+  .admission-step > span { font-size: 9px; }
+  .admission-step h3 { margin-top: 5px; font-size: 14px; }
+  .admission-step-date { margin-top: 5px; font-size: 10px; }
+  .admission-links-panel { margin-top: 36px; padding: 22px 18px; }
+  .admission-info-links { width: 100%; flex-direction: column; }
+  .admission-info-links a { justify-content: space-between; }
+  .admission-contact { align-items: flex-start; flex-direction: column; gap: 12px; }
+}
