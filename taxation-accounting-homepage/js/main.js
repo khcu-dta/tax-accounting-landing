@@ -77,7 +77,7 @@ toggle.addEventListener("click", () => {
 // 교육과정 전체 테이블 출력
 // ===================================
 
-function renderCurriculum() {
+function renderCurriculum(panelId = "curriculumPanel") {
   const curriculum = SITE_CONTENT.curriculum;
   const years = [1, 2, 3, 4];
 
@@ -136,7 +136,7 @@ function renderCurriculum() {
   const totalCount = firstCount + secondCount;
   const totalCredits = firstCredits + secondCredits;
 
-  const panel = document.getElementById("curriculumPanel");
+  const panel = document.getElementById(panelId);
 
   if (!panel) return;
 
@@ -310,6 +310,40 @@ function renderCurriculum() {
 
     document.head.appendChild(style);
   }
+}
+
+// AI 페이지 교과목 개설표 팝업
+const curriculumModal = document.getElementById("aiCurriculumModal");
+const openCurriculumButton = document.getElementById("openAiCurriculum");
+let lastCurriculumTrigger = null;
+
+function closeCurriculumModal() {
+  if (!curriculumModal) return;
+  curriculumModal.classList.remove("is-open");
+  curriculumModal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("curriculum-modal-open");
+  if (lastCurriculumTrigger) lastCurriculumTrigger.focus();
+}
+
+if (curriculumModal && openCurriculumButton) {
+  openCurriculumButton.addEventListener("click", () => {
+    lastCurriculumTrigger = openCurriculumButton;
+    renderCurriculum("aiCurriculumPanel");
+    curriculumModal.classList.add("is-open");
+    curriculumModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("curriculum-modal-open");
+    curriculumModal.querySelector(".curriculum-modal-dialog").focus();
+  });
+
+  curriculumModal.querySelectorAll("[data-close-curriculum]").forEach(button => {
+    button.addEventListener("click", closeCurriculumModal);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && curriculumModal.classList.contains("is-open")) {
+      closeCurriculumModal();
+    }
+  });
 }
 
 // 교육과정 실행
