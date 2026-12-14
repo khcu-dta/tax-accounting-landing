@@ -985,6 +985,10 @@ body.curriculum-modal-open { overflow: hidden; }
   flex: 0 0 42px;
   width: 42px;
   height: 42px;
+  background-image: url('https://i.imgur.com/mXaCfjh.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 .brand-copy .brand-department-name {
   color: var(--red);
