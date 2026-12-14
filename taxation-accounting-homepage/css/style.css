@@ -975,14 +975,16 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 .footer-brand-copy {
   width: max-content;
-  align-items: flex-start;
-  text-align: left;
+  align-items: stretch;
 }
 .footer-school-name,
 .footer-brand .footer-department-name {
   display: block;
   width: 100%;
-  text-align: left;
+  white-space: nowrap;
+  text-align: justify;
+  text-align-last: justify;
+  text-justify: inter-character;
 }
 .footer-brand .footer-department-name {
   color: #e4c987;
