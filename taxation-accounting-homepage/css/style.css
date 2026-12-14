@@ -715,3 +715,79 @@ body.curriculum-modal-open { overflow: hidden; }
   .curriculum-modal-content .curriculum-table th,
   .curriculum-modal-content .curriculum-table td { padding: 9px 7px; }
 }
+
+
+/* AI 페이지: 입학 준비 바로가기 패널 */
+.ai-admission-panel {
+  margin-top: 30px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 16px;
+  background: rgba(255,255,255,.07);
+}
+.ai-admission-panel-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+.ai-admission-panel-heading > span {
+  color: #e8d6a8;
+  font: 700 10px var(--display);
+  letter-spacing: 1.3px;
+}
+.ai-admission-panel-heading strong {
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: -.04em;
+}
+.ai-admission-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.ai-admission-links a {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px 16px;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease;
+}
+.ai-admission-links a:hover {
+  transform: translateY(-3px);
+  background: #f8f5ee;
+}
+.ai-admission-links a span {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.ai-admission-links small {
+  color: var(--muted);
+  font: 700 9px var(--display);
+  letter-spacing: .8px;
+}
+.ai-admission-links strong {
+  font-size: 13px;
+  line-height: 1.4;
+}
+.ai-admission-links a > b {
+  flex: 0 0 auto;
+  color: var(--blue);
+  font-size: 18px;
+}
+.ai-admission-main-link { margin-top: 16px; }
+@media (max-width: 760px) {
+  .ai-admission-panel { padding: 19px 15px; }
+  .ai-admission-links { grid-template-columns: 1fr; gap: 8px; }
+  .ai-admission-links a { padding: 14px 15px; }
+  .ai-admission-links strong { font-size: 13px; }
+  .ai-admission-main-link { width: 100%; justify-content: center; }
+}
