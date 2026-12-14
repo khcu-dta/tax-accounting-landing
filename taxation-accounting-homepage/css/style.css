@@ -609,3 +609,21 @@
   .ai-course-card { padding: 21px; }
   .ai-vision-banner { padding: 29px 22px; }
 }
+
+
+/* HOME 히어로의 학교·학과명 가독성 강화 */
+.hero-school-name {
+  font-family: var(--font);
+  font-size: clamp(15px, 1.35vw, 18px);
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+@media (max-width: 760px) {
+  .hero-school-name {
+    font-size: 14px;
+    letter-spacing: 0;
+    margin-bottom: 18px;
+  }
+}
