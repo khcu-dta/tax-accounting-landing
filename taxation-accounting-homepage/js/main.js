@@ -3,7 +3,7 @@ const MENU = [
   {id:"home",label:"HOME",dock:"홈",icon:"⌂"},
   {id:"about",label:"학과 소개",dock:"학과",icon:"🏫"},
  // {id:"curriculum",label:"교육과정",dock:"교육",icon:"02"},
-  {id:"nano",label:"나노디그리 과정",dock:"나노",icon:"NANO"},
+  {id:"nano",label:"나노디그리 과정",dock:"나노디그리",icon:"NANO"},
   {id:"program",label:"특성화 프로그램",dock:"특성화",icon:"04"},
   {id:"ai",label:"AI 시대의 세무회계학과",dock:"AI",icon:"05"},
   {id:"admission",label:"입학 안내",dock:"입학",icon:"IN"},
