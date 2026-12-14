@@ -861,3 +861,93 @@ body.curriculum-modal-open { overflow: hidden; }
 .after-row .admission-step > span { color: var(--blue); }
 .admission-step-date:before { content: none; }
 .admission-step-date { padding-left: 0; }
+
+
+/* ABOUT: 2026학년도 재학생 규모 */
+.about-enrollment-proof {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr);
+  gap: 28px 48px;
+  align-items: center;
+  margin-top: 72px;
+  padding: clamp(26px, 4.5vw, 48px);
+  border-radius: 18px;
+  background: #f7f8fa;
+}
+.about-enrollment-copy .eyebrow {
+  margin: 0 0 13px;
+  color: var(--red);
+}
+.about-enrollment-copy h2 {
+  margin: 0;
+  font-size: clamp(25px, 3.3vw, 38px);
+  line-height: 1.4;
+  letter-spacing: -.06em;
+}
+.about-enrollment-copy h2 em {
+  color: var(--red);
+  font-style: normal;
+}
+.about-enrollment-copy > p:last-child {
+  max-width: 540px;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+.about-enrollment-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 205px;
+  padding: 24px 18px;
+  border: 1px solid rgba(166, 25, 46, .13);
+  border-radius: 15px;
+  background: #fff;
+  text-align: center;
+}
+.about-enrollment-label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+.about-enrollment-stat strong {
+  display: block;
+  margin: 8px 0 7px;
+  color: var(--red);
+  font: 800 clamp(48px, 6vw, 66px)/1 var(--display);
+  letter-spacing: -3px;
+}
+.about-enrollment-stat strong span {
+  margin-left: 4px;
+  font: 700 22px var(--font);
+  letter-spacing: -.04em;
+}
+.about-enrollment-rank {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+.about-enrollment-source {
+  grid-column: 1 / -1;
+  margin: -8px 0 0;
+  color: #9296a0;
+  font-size: 10px;
+  line-height: 1.7;
+}
+@media (max-width: 760px) {
+  .about-enrollment-proof {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 48px;
+    padding: 25px 19px;
+    border-radius: 14px;
+  }
+  .about-enrollment-copy h2 { font-size: 27px; }
+  .about-enrollment-copy > p:last-child { font-size: 12px; }
+  .about-enrollment-stat { min-height: 175px; }
+  .about-enrollment-stat strong { font-size: 56px; }
+  .about-enrollment-source { margin-top: -5px; font-size: 9px; }
+}
