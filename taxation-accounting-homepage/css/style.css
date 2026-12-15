@@ -1008,14 +1008,68 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 
 
-/* HOME HERO: 재적학생 수를 선명하게 드러내는 대비형 통계 카드 */
-.hero-content{max-width:600px}
-.hero-stat-card{
+
+/* HOME HERO: 장학금 혜택과 재적학생 경쟁력을 나란히 강조 */
+.hero-content{max-width:37vw}
+.hero-stat-group{
   position:absolute;
   z-index:3;
   top:50%;
   right:clamp(35px,8vw,120px);
   transform:translateY(-50%);
+  display:flex;
+  align-items:stretch;
+  gap:18px;
+}
+.hero-scholarship-card{
+  width:clamp(230px,22vw,290px);
+  padding:30px 24px 25px;
+  border:1px solid rgba(228,201,135,.85);
+  border-radius:18px;
+  background:linear-gradient(150deg,rgba(255,255,255,.97),rgba(255,248,231,.96));
+  color:#343943;
+  box-shadow:0 20px 55px rgba(20,0,8,.27);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  text-align:center;
+}
+.hero-scholarship-eyebrow{
+  color:#8b6a2d;
+  font:800 10px var(--display);
+  letter-spacing:1.8px;
+}
+.hero-scholarship-card strong{
+  display:block;
+  margin:18px 0 12px;
+  color:var(--red);
+  font:800 clamp(54px,5.5vw,76px)/1 var(--display);
+  letter-spacing:-4px;
+}
+.hero-scholarship-card strong em{font-style:normal;color:#b08d45}
+.hero-scholarship-copy{
+  color:#343943;
+  font-size:16px;
+  font-weight:900;
+  line-height:1.55;
+  word-break:keep-all;
+}
+.hero-scholarship-card small{
+  display:block;
+  margin-top:20px;
+  padding-top:12px;
+  border-top:1px solid #eadfc7;
+  color:#765a2b;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.6;
+}
+
+/* HOME HERO: 재적학생 수를 선명하게 드러내는 대비형 통계 카드 */
+.hero-content{max-width:600px}
+.hero-stat-card{
+  position:relative;
+  flex:0 0 clamp(290px,31vw,390px);
   width:clamp(290px,31vw,390px);
   padding:34px 32px 30px;
   border:2px solid #e4c987;
@@ -1061,21 +1115,43 @@ body.curriculum-modal-open { overflow: hidden; }
 .hero-stat-card p{margin:0 0 12px;color:#454b55;font-size:12px;font-weight:600;line-height:1.7}
 .hero-stat-card small{display:block;padding-top:11px;border-top:1px solid #eadfc7;color:#765a2b;font-size:10px;font-weight:700;line-height:1.7;word-break:keep-all}
 @media(max-width:1050px){
-  .hero-content{max-width:52%}
-  .hero-stat-card{right:4%;width:36%;padding:28px 24px}
+  .hero{min-height:850px;align-items:flex-start}
+  .hero-content{max-width:100%}
+  .hero-stat-group{
+    top:auto;
+    right:4%;
+    bottom:75px;
+    left:4%;
+    transform:none;
+    justify-content:center;
+  }
+  .hero-scholarship-card{width:clamp(220px,30vw,290px)}
+  .hero-stat-card{flex:0 1 390px;width:auto;padding:28px 24px}
   .hero-stat-number{font-size:clamp(68px,8vw,88px)}
 }
 @media(max-width:760px){
   .hero{min-height:0;display:flex;flex-direction:column;align-items:stretch;padding:58px 25px 90px}
   .hero-content{max-width:100%}
-  .hero-stat-card{
+  .hero-stat-group{
     position:relative;
     top:auto;
     right:auto;
+    bottom:auto;
+    left:auto;
     transform:none;
     width:100%;
-    max-width:390px;
     margin:38px 0 0;
+    flex-direction:column;
+    align-items:center;
+  }
+  .hero-scholarship-card{width:100%;max-width:390px;padding:23px 24px 20px}
+  .hero-scholarship-card strong{margin:12px 0 8px;font-size:64px}
+  .hero-scholarship-card small{margin-top:14px}
+  .hero-stat-card{
+    flex:0 1 auto;
+    width:100%;
+    max-width:390px;
+    margin:0;
     padding:25px 24px 23px;
   }
   .hero-stat-eyebrow{margin-bottom:16px}\n  .hero-stat-rank{margin-bottom:18px;padding:11px 10px;font-size:11px}
