@@ -1022,13 +1022,14 @@ body.curriculum-modal-open { overflow: hidden; }
   gap:18px;
 }
 .hero-scholarship-card{
-  width:clamp(230px,22vw,290px);
-  padding:30px 24px 25px;
-  border:1px solid rgba(228,201,135,.85);
+  flex:0 0 clamp(290px,31vw,390px);
+  width:clamp(290px,31vw,390px);
+  padding:34px 32px 30px;
+  border:2px solid #e4c987;
   border-radius:18px;
-  background:linear-gradient(150deg,rgba(255,255,255,.97),rgba(255,248,231,.96));
+  background:linear-gradient(145deg,#fff 0%,#fffaf0 100%);
   color:#343943;
-  box-shadow:0 20px 55px rgba(20,0,8,.27);
+  box-shadow:0 24px 65px rgba(20,0,8,.38),0 0 0 6px rgba(228,201,135,.18);
   display:flex;
   flex-direction:column;
   justify-content:center;
@@ -1125,7 +1126,7 @@ body.curriculum-modal-open { overflow: hidden; }
     transform:none;
     justify-content:center;
   }
-  .hero-scholarship-card{width:clamp(220px,30vw,290px)}
+  .hero-scholarship-card{flex:0 1 390px;width:auto;min-width:0}
   .hero-stat-card{flex:0 1 390px;width:auto;padding:28px 24px}
   .hero-stat-number{font-size:clamp(68px,8vw,88px)}
 }
@@ -1144,7 +1145,7 @@ body.curriculum-modal-open { overflow: hidden; }
     flex-direction:column;
     align-items:center;
   }
-  .hero-scholarship-card{width:100%;max-width:390px;padding:23px 24px 20px}
+  .hero-scholarship-card{flex:0 1 auto;width:100%;max-width:390px;padding:25px 24px 23px}
   .hero-scholarship-card strong{margin:12px 0 8px;font-size:64px}
   .hero-scholarship-card small{margin-top:14px}
   .hero-stat-card{
