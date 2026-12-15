@@ -1294,3 +1294,9 @@ body.curriculum-modal-open { overflow: hidden; }
   width: 100%;
   text-align: center;
 }
+
+/* HOME HERO: 재학생·휴학생 포함 안내 문구 가운데 정렬 */
+.hero-stat-card > p {
+  width: 100%;
+  text-align: center;
+}
