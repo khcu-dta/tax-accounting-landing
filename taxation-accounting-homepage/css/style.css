@@ -1008,7 +1008,7 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 
 
-/* HOME HERO: 학과 규모를 보여주는 재적학생 수 강조 영역 */
+/* HOME HERO: 재적학생 수를 선명하게 드러내는 대비형 통계 카드 */
 .hero-content{max-width:600px}
 .hero-stat-card{
   position:absolute;
@@ -1018,30 +1018,30 @@ body.curriculum-modal-open { overflow: hidden; }
   transform:translateY(-50%);
   width:clamp(290px,31vw,390px);
   padding:34px 32px 30px;
-  border:1px solid rgba(255,255,255,.35);
+  border:2px solid #e4c987;
   border-radius:18px;
-  background:rgba(105,8,25,.28);
-  box-shadow:0 20px 55px rgba(45,0,10,.16);
-  backdrop-filter:blur(8px);
+  background:linear-gradient(145deg,#fff 0%,#fffaf0 100%);
+  box-shadow:0 24px 65px rgba(20,0,8,.38),0 0 0 6px rgba(228,201,135,.18);
 }
 .hero-stat-eyebrow{
   display:block;
-  margin-bottom:28px;
-  color:#f0dba8;
-  font:700 10px var(--display);
+  margin-bottom:25px;
+  color:#8b6a2d;
+  font:800 10px var(--display);
   letter-spacing:2px;
 }
-.hero-stat-label{display:block;color:rgba(255,255,255,.82);font-size:13px;font-weight:700}
+.hero-stat-label{display:block;color:#343943;font-size:13px;font-weight:800}
 .hero-stat-number{
   margin:7px 0 12px;
-  color:#fff;
+  color:var(--red);
   font:800 clamp(76px,8vw,108px)/1 var(--display);
   letter-spacing:-6px;
   white-space:nowrap;
+  text-shadow:0 2px 0 rgba(166,25,46,.08);
 }
-.hero-stat-number span{margin-left:8px;color:#f0dba8;font:700 27px var(--font);letter-spacing:-1px}
-.hero-stat-card p{margin:0 0 12px;color:rgba(255,255,255,.9);font-size:12px;line-height:1.7}
-.hero-stat-card small{display:block;color:#f0dba8;font-size:10px;line-height:1.7;word-break:keep-all}
+.hero-stat-number span{margin-left:8px;color:#8b6a2d;font:800 27px var(--font);letter-spacing:-1px}
+.hero-stat-card p{margin:0 0 12px;color:#454b55;font-size:12px;font-weight:600;line-height:1.7}
+.hero-stat-card small{display:block;padding-top:11px;border-top:1px solid #eadfc7;color:#765a2b;font-size:10px;font-weight:700;line-height:1.7;word-break:keep-all}
 @media(max-width:1050px){
   .hero-content{max-width:52%}
   .hero-stat-card{right:4%;width:36%;padding:28px 24px}
