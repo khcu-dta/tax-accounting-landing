@@ -1178,15 +1178,15 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 
 
-/* HOME HERO: 두 통계 카드를 정사각형으로 통일 */
+/* HOME HERO: 두 통계 카드의 가로 폭을 넓혀 설명 문구 한 줄 표시 */
 .hero-stat-card,
 .hero-scholarship-card{
   box-sizing:border-box;
-  flex:0 0 300px;
-  width:300px;
+  flex:0 0 340px;
+  width:340px;
   height:300px;
   min-height:300px;
-  padding:24px;
+  padding:20px;
   display:flex;
   flex-direction:column;
   justify-content:center;
@@ -1247,11 +1247,11 @@ body.curriculum-modal-open { overflow: hidden; }
 @media(max-width:1050px){
   .hero-scholarship-card,
   .hero-stat-card{
-    flex:0 0 300px;
-    width:300px;
+    flex:0 0 340px;
+    width:340px;
     height:300px;
     min-height:300px;
-    padding:24px;
+    padding:20px;
   }
   .hero-stat-number,
   .hero-scholarship-number,
