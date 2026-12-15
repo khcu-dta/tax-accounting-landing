@@ -1066,7 +1066,7 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 
 /* HOME HERO: 재적학생 수를 선명하게 드러내는 대비형 통계 카드 */
-.hero-content{max-width:600px}
+.hero-content{max-width:37vw}
 .hero-stat-card{
   position:relative;
   flex:0 0 clamp(290px,31vw,390px);
