@@ -1273,3 +1273,16 @@ body.curriculum-modal-open { overflow: hidden; }
   .hero-stat-card p,
   .hero-scholarship-card p{font-size:11px}
 }
+
+
+/* HOME HERO: 핵심 통계 숫자와 기준 문구 가운데 정렬 */
+.hero-stat-label,
+.hero-stat-number {
+  width: 100%;
+  text-align: center;
+}
+.hero-scholarship-number {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
