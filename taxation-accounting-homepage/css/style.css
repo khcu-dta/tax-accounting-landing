@@ -1286,3 +1286,14 @@ body.curriculum-modal-open { overflow: hidden; }
   justify-content: center;
   text-align: center;
 }
+
+
+/* HOME HERO: 통계 카드의 설명 및 기준 문구 정렬 */
+.hero-stat-card > p {
+  width: 100%;
+  text-align: center;
+}
+.hero-scholarship-card > small {
+  width: 100%;
+  text-align: left;
+}
