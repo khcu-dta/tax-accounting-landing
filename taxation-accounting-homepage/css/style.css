@@ -1176,3 +1176,100 @@ body.curriculum-modal-open { overflow: hidden; }
   .hero-stat-number,.hero-scholarship-number{font-size:clamp(76px,20vw,96px)}
   .hero-bottom{bottom:18px}
 }
+
+
+/* HOME HERO: 두 통계 카드를 정사각형으로 통일 */
+.hero-stat-card,
+.hero-scholarship-card{
+  box-sizing:border-box;
+  flex:0 0 300px;
+  width:300px;
+  height:300px;
+  min-height:300px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.hero-stat-eyebrow{
+  align-self:flex-start;
+  margin:0 0 16px;
+  text-align:left;
+}
+.hero-stat-rank{
+  margin:0 0 15px;
+  padding:10px 12px;
+  font-size:12px;
+}
+.hero-stat-label{font-size:12px}
+.hero-stat-number,
+.hero-scholarship-number{
+  margin:7px 0 10px;
+  font-size:clamp(66px,5.3vw,78px);
+  letter-spacing:-5px;
+}
+.hero-stat-number span{font-size:23px}
+.hero-stat-card p,
+.hero-scholarship-card p{
+  margin:0 0 10px;
+  font-size:11px;
+  line-height:1.55;
+}
+.hero-stat-card small,
+.hero-scholarship-card small{
+  margin-top:auto;
+  padding-top:9px;
+  font-size:9px;
+  line-height:1.5;
+}
+.hero-scholarship-number{
+  display:flex;
+  align-items:baseline;
+  gap:7px;
+  white-space:nowrap;
+}
+.hero-scholarship-number small{
+  margin:0;
+  padding:0;
+  border:0;
+  color:#b08d45;
+  font-size:22px;
+  font-weight:900;
+  line-height:1;
+}
+.hero-scholarship-number strong{
+  display:inline;
+  margin:0;
+  color:var(--red);
+  font:800 clamp(66px,5.3vw,78px)/1 var(--display);
+  letter-spacing:-5px;
+}
+@media(max-width:1050px){
+  .hero-scholarship-card,
+  .hero-stat-card{
+    flex:0 0 300px;
+    width:300px;
+    height:300px;
+    min-height:300px;
+    padding:24px;
+  }
+  .hero-stat-number,
+  .hero-scholarship-number,
+  .hero-scholarship-number strong{font-size:68px}
+}
+@media(max-width:760px){
+  .hero-scholarship-card,
+  .hero-stat-card{
+    flex:0 0 auto;
+    width:min(100%,300px);
+    height:auto;
+    min-height:0;
+    aspect-ratio:1;
+    padding:24px;
+  }
+  .hero-stat-number,
+  .hero-scholarship-number,
+  .hero-scholarship-number strong{font-size:clamp(66px,20vw,78px)}
+  .hero-stat-card p,
+  .hero-scholarship-card p{font-size:11px}
+}
