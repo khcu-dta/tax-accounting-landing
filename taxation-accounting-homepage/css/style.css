@@ -1030,6 +1030,24 @@ body.curriculum-modal-open { overflow: hidden; }
   font:800 10px var(--display);
   letter-spacing:2px;
 }
+.hero-stat-rank{
+  display:block;
+  margin:0 0 22px;
+  padding:12px 14px;
+  border-radius:9px;
+  background:var(--red);
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  line-height:1.55;
+  letter-spacing:-.035em;
+  text-align:center;
+  box-shadow:0 5px 14px rgba(166,25,46,.2);
+}
+.hero-stat-rank strong{
+  color:#f5dfad;
+  font-weight:900;
+}
 .hero-stat-label{display:block;color:#343943;font-size:13px;font-weight:800}
 .hero-stat-number{
   margin:7px 0 12px;
@@ -1060,7 +1078,7 @@ body.curriculum-modal-open { overflow: hidden; }
     margin:38px 0 0;
     padding:25px 24px 23px;
   }
-  .hero-stat-eyebrow{margin-bottom:18px}
+  .hero-stat-eyebrow{margin-bottom:16px}\n  .hero-stat-rank{margin-bottom:18px;padding:11px 10px;font-size:11px}
   .hero-stat-number{font-size:clamp(76px,20vw,96px)}
   .hero-bottom{bottom:18px}
 }
