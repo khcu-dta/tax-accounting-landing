@@ -1302,7 +1302,7 @@ body.curriculum-modal-open { overflow: hidden; }
 }
 
 /* HOME HERO: 중간 화면 폭에서는 캐치프라이즈 아래로 통계 카드 배치 */
-@media (min-width: 761px) and (max-width: 1350px) {
+@media (min-width: 761px) and (max-width: 1280px) {
   .hero {
     min-height: 0;
     display: flex;
