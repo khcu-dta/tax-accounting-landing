@@ -1300,3 +1300,29 @@ body.curriculum-modal-open { overflow: hidden; }
   width: 100%;
   text-align: center;
 }
+
+/* HOME HERO: 중간 화면 폭에서는 캐치프라이즈 아래로 통계 카드 배치 */
+@media (min-width: 761px) and (max-width: 1350px) {
+  .hero {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-bottom: 90px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-stat-group {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    margin: 38px 0 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
