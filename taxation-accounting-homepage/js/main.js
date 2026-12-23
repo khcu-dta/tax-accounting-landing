@@ -21,6 +21,29 @@ nav.innerHTML = MENU.map(m =>
 
 const dockItems = ["home","ai","nano","program","community","admission"];
 
+// 커뮤니티의 입학 안내 카드를 지정 기간에만 입학설명회로 전환
+function updateCommunityAdmissionCard() {
+  const card = document.querySelector('#page-community a.community-card[href*="#admission"]');
+  if (!card) return;
+
+  const now = Date.now();
+  const start = Date.parse("2026-12-24T09:00:00+09:00");
+  const end = Date.parse("2027-01-08T21:00:00+09:00");
+  const isEventPeriod = now >= start && now <= end;
+
+  if (isEventPeriod) {
+    card.href = "https://go.khcu.ac.kr/ad/notice/detail.do?seq=200386863";
+    card.setAttribute("aria-label", "입학설명회 안내 새 창에서 열기");
+    card.querySelector(".community-name").textContent = "입학설명회";
+  } else {
+    card.href = "https://taxation-accounting-homepage.vercel.app/#admission";
+    card.setAttribute("aria-label", "입학안내 새 창에서 열기");
+    card.querySelector(".community-name").textContent = "입학 안내";
+  }
+}
+
+updateCommunityAdmissionCard();
+
 dock.innerHTML = dockItems.map(id => {
   const m = MENU.find(x => x.id === id);
   return `
